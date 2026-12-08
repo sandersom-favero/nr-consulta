@@ -27,11 +27,27 @@ As associações entre itens, ementas e graus de infração são geradas automat
 
 ### Tela inicial
 
-![Tela inicial do NR Consulta](screenshots/tela-inicial.png)
+| Modo claro | Modo escuro |
+| --- | --- |
+| <img src="https://github.com/user-attachments/assets/e4cc3370-9bbe-437e-935f-228a582032db" width="260" alt="Tela inicial do NR Consulta em modo claro"> | <img src="https://github.com/user-attachments/assets/6616f020-b927-4d1b-a55f-9f092f8cd990" width="260" alt="Tela inicial do NR Consulta em modo escuro"> |
 
-### Obtenção e processamento do PDF oficial
+### Carregamento da NR 01
 
-![Processamento de uma Norma Regulamentadora](screenshots/norma.png)
+| Modo claro | Modo escuro |
+| --- | --- |
+| <img src="https://github.com/user-attachments/assets/d0eb46d7-b3f7-4cf8-959b-44184439d35e" width="260" alt="Carregamento da NR 01 em modo claro"> | <img src="https://github.com/user-attachments/assets/733d0c4c-8382-49f7-98f5-98e981542513" width="260" alt="Carregamento da NR 01 em modo escuro"> |
+
+### Leitura da NR 01
+
+| Modo claro | Modo escuro |
+| --- | --- |
+| <img src="https://github.com/user-attachments/assets/6ead6866-46eb-4f69-abe9-57377375e127" width="260" alt="Leitura da NR 01 em modo claro"> | <img src="https://github.com/user-attachments/assets/b4c7444e-9b5b-4d07-aef3-a085deb497df" width="260" alt="Leitura da NR 01 em modo escuro"> |
+
+### Tabela e matriz de risco
+
+| Classificação das consequências | Matriz de risco |
+| --- | --- |
+| <img src="https://github.com/user-attachments/assets/db5bd7ad-5b36-49f0-a5f4-8b2bffb41548" width="260" alt="Tabela de classificação das consequências na NR 01"> | <img src="https://github.com/user-attachments/assets/a8cae67c-2795-4d39-8ab4-19a826f8949b" width="260" alt="Matriz de risco com categorias coloridas"> |
 
 ## Download
 
