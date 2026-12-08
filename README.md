@@ -13,7 +13,7 @@ O NR Consulta é um aplicativo gratuito para Android que facilita a localizaçã
 * sumário clicável e navegação direta entre os itens;
 * obtenção e processamento local dos PDFs oficiais;
 * armazenamento das normas já abertas para consulta offline;
-* verificação automática de atualizações após 90 dias;
+* verificação automática de atualizações após 07 dias;
 * tabelas, imagens e gráficos adaptados à tela do dispositivo;
 * ampliação de imagens com gesto de pinça;
 * temas claro e escuro;
